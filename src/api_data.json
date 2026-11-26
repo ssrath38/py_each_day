@@ -1,0 +1,44 @@
+[
+  {
+    "id": 101,
+    "name": "Riya",
+    "email": "riya@example.com",
+    "location": "Delhi",
+    "is_active": true
+  },
+  {
+    "id": 102,
+    "name": "Aman",
+    "email": "aman@example.com",
+    "location": "Mumbai",
+    "is_active": false
+  },
+  {
+    "id": 103,
+    "name": "Sneha",
+    "email": "sneha@example.com",
+    "location": "Bengaluru",
+    "is_active": true
+  },
+  {
+    "id": 104,
+    "name": "Vikram",
+    "email": "vikram@example.com",
+    "location": "Hyderabad",
+    "is_active": true
+  },
+  {
+    "id": 105,
+    "name": "Ananya",
+    "email": "ananya@example.com",
+    "location": "Kolkata",
+    "is_active": false
+  },
+  {
+    "id": 106,
+    "name": "Rohan",
+    "email": "rohan@example.com",
+    "location": "Bhubaneswar",
+    "is_active": true
+  }
+]
